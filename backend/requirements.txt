@@ -1,0 +1,27 @@
+# Object Detection Backend Requirements
+# Install in Colab with: pip install -r requirements.txt
+
+# Core deep learning
+ultralytics>=8.1.0
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Inference acceleration
+onnx>=1.15.0
+onnxruntime-gpu>=1.17.0      # ONNX Runtime with TensorRT EP
+# tensorrt is pre-installed in Colab GPU environments
+# pycuda is also available in Colab GPU environments
+
+# Web server
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# Tunnel (expose Colab → internet)
+pyngrok>=7.0.0
+nest_asyncio>=1.6.0
+
+# Vision & utilities
+opencv-python>=4.9.0
+numpy>=1.24.0
+matplotlib>=3.8.0

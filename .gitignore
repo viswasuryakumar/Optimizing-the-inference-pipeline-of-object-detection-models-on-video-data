@@ -1,0 +1,38 @@
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Python / Backend
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/venv/
+backend/env/
+
+# Large Model Files (Deep Learning standard)
+*.pt
+*.onnx
+*.engine
+*.weights
+
+# Evaluation / Results
+eval_images/
+results/*.json
+!results/benchmark_results.json
+!results/map_results.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / Miscellaneous
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
